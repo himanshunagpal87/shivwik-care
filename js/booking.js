@@ -482,7 +482,7 @@ async function initArticlePage() {
 const MIN_RATINGS_TO_SHOW = 5;
 // Testing-phase ratings were cleared on 27 Sep 2026; the section appears once
 // real patients have given MIN_RATINGS_TO_SHOW ratings.
-const RATINGS_SECTION_ENABLED = true;
+const RATINGS_SECTION_ENABLED = false; // google-reviews-v1: WhatsApp ratings are internal only; home page links to Google reviews
 
 async function initTestimonials() {
   const section = document.getElementById("testimonials");
